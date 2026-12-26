@@ -1,8 +1,8 @@
 /* ==============================================================
  *  Dump Version   : 1.0
- *  Dump Date      : 2026-12-26 18:20:55
+ *  Dump Date      : 2026-12-26 22:10:11
  *  Roblox Version : version-52ce6b53b208434f
- *  Time Taken     : 12455 ms
+ *  Time Taken     : 11678 ms
  * ============================================================== */
 #pragma once
 
@@ -28,7 +28,11 @@ namespace Offsets {
          inline constexpr uintptr_t ChildrenStride = 0x10;
          inline constexpr uintptr_t This = 0x8;
          inline constexpr uintptr_t Ctrl = 0x10;
+         inline constexpr uintptr_t Sandboxed = 0x94;
          inline constexpr uintptr_t PredictionMode = 0x97;
+         inline constexpr uintptr_t Archivable = 0x94;
+         inline constexpr uintptr_t DefinesCapabilities = 0x94;
+         inline constexpr uintptr_t archivable = 0x94;
          inline constexpr uintptr_t New = 0x20c33a0;
          inline constexpr uintptr_t FromExisting = 0x20c4120;
          inline constexpr uintptr_t SetParent = 0x1dfa8d0;
@@ -83,6 +87,9 @@ namespace Offsets {
     namespace FastCluster {
          inline constexpr uintptr_t VTableRva = 0x7617428;
          inline constexpr uintptr_t SubVTableRva = 0x7617568;
+         inline constexpr uintptr_t Subobject = 0x1c0;
+         inline constexpr uintptr_t EntityBegin = 0x178;
+         inline constexpr uintptr_t EntityEnd = 0x180;
     }
 
     namespace FastClusterBinding {
@@ -92,6 +99,8 @@ namespace Offsets {
 
     namespace PartCluster {
          inline constexpr uintptr_t VTableRva = 0x7615f78;
+         inline constexpr uintptr_t Cluster = 0x68;
+         inline constexpr uintptr_t Update = 0x437b530;
     }
 
     namespace FastClusterEntity {
@@ -106,6 +115,8 @@ namespace Offsets {
          inline constexpr uintptr_t BBoxMinY = 0x9c;
          inline constexpr uintptr_t BBoxMaxZ = 0xac;
          inline constexpr uintptr_t BBoxMinZ = 0xa0;
+         inline constexpr uintptr_t PrimitiveIndexArrayEnd = 0x88;
+         inline constexpr uintptr_t MaterialPtr = 0x20;
     }
 
     namespace PreRenderJob {
@@ -117,10 +128,11 @@ namespace Offsets {
          inline constexpr uintptr_t RenderView = 0xc50;
          inline constexpr uintptr_t FakeDataModel = 0xaf0;
          inline constexpr uintptr_t Dimensions = 0xb10;
+         inline constexpr uintptr_t ViewMatrix = 0x1b0;
     }
 
     namespace FakeDataModel {
-         inline constexpr uintptr_t Pointer = 0x93ead30;
+         inline constexpr uintptr_t Pointer = 0x940d350;
          inline constexpr uintptr_t RealDataModel = 0x1f8;
     }
 
@@ -135,6 +147,7 @@ namespace Offsets {
          inline constexpr uintptr_t GameId = 0x1a0;
          inline constexpr uintptr_t JobId = 0x2f8;
          inline constexpr uintptr_t PlaceId = 0x1a8;
+         inline constexpr uintptr_t Genre = 0x1bc;
          inline constexpr uintptr_t Environment = 0x2d8;
          inline constexpr uintptr_t ServerRegion = 0x318;
          inline constexpr uintptr_t workspace = 0x168;
@@ -142,37 +155,59 @@ namespace Offsets {
          inline constexpr uintptr_t MatchmakingType = 0x1c0;
          inline constexpr uintptr_t CreatorType = 0x1b8;
          inline constexpr uintptr_t GearGenreSetting = 0x7dc;
+         inline constexpr uintptr_t ServerIP = 0x5d0;
+         inline constexpr uintptr_t ToRenderView1 = 0x1e0;
+         inline constexpr uintptr_t ToRenderView2 = 0x8;
+         inline constexpr uintptr_t ToRenderView3 = 0x28;
     }
 
     namespace Workspace {
          inline constexpr uintptr_t CurrentCamera = 0x4d0;
-         inline constexpr uintptr_t InputSinkEnabled = 0x52c;
          inline constexpr uintptr_t RenderingCacheOptimizations = 0x578;
          inline constexpr uintptr_t ReplicationFrequency = 0x57c;
+         inline constexpr uintptr_t AvatarUnificationMode = 0x510;
+         inline constexpr uintptr_t TouchEventsUseCollisionGroups = 0x5a8;
          inline constexpr uintptr_t PlayerScriptsUseInputActionSystemStorage = 0x56c;
          inline constexpr uintptr_t ModelStreamingBehavior = 0x548;
          inline constexpr uintptr_t StreamingMinRadius = 0x59c;
+         inline constexpr uintptr_t StreamingAdaptiveRadius = 0x5bf;
          inline constexpr uintptr_t ValidateEnabledProximityPrompt = 0x5b8;
+         inline constexpr uintptr_t StreamingIntegrityMode = 0x598;
          inline constexpr uintptr_t StreamingTargetRadius = 0x5a0;
+         inline constexpr uintptr_t FallHeightEnabled = 0x5be;
+         inline constexpr uintptr_t TouchesUseCollisionGroups = 0x5c2;
+         inline constexpr uintptr_t UseNewLuauTypeSolver = 0x5b4;
+         inline constexpr uintptr_t ClientAnimatorThrottling = 0x514;
          inline constexpr uintptr_t Terrain = 0x4e0;
          inline constexpr uintptr_t PredictiveStreamingMode = 0x570;
          inline constexpr uintptr_t LayeredClothingCacheOptimizations = 0x534;
          inline constexpr uintptr_t PlayerCharacterDestroyBehavior = 0x564;
          inline constexpr uintptr_t LuauTypeCheckMode = 0x538;
          inline constexpr uintptr_t MeshPartHeadsAndAccessories = 0x540;
+         inline constexpr uintptr_t MeshStreamingAndImprovedLods = 0x544;
          inline constexpr uintptr_t FluidForces = 0x520;
          inline constexpr uintptr_t SignalBehaviorStorage = 0x590;
          inline constexpr uintptr_t Retargeting = 0x584;
          inline constexpr uintptr_t EnableSLIMAvatars = 0x518;
          inline constexpr uintptr_t WatermarkHash = 0x4a0;
+         inline constexpr uintptr_t ImprovedPhysicsReplication = 0x528;
+         inline constexpr uintptr_t NextGenerationPhysicsSolver = 0x54c;
          inline constexpr uintptr_t AirTurbulenceIntensity = 0x508;
+         inline constexpr uintptr_t AllowThirdPartySales = 0x5bc;
+         inline constexpr uintptr_t StreamingEnabledStorage = 0x5c0;
+         inline constexpr uintptr_t DistributedGameTime = 0x4f0;
+         inline constexpr uintptr_t UseFixedSimulationStorage = 0x5b0;
          inline constexpr uintptr_t ParticlesUseDynamicWind = 0x558;
          inline constexpr uintptr_t IKControlConstraintSupport = 0x524;
          inline constexpr uintptr_t PhysicsSteppingMethod = 0x560;
+         inline constexpr uintptr_t RejectCharacterDeletions = 0x574;
+         inline constexpr uintptr_t StreamOutBehavior = 0x594;
+         inline constexpr uintptr_t ExpandedTerrain = 0x51c;
          inline constexpr uintptr_t PathfindingUseImprovedSearch = 0x55c;
          inline constexpr uintptr_t SandboxedInstanceMode = 0x588;
          inline constexpr uintptr_t NextGenerationReplicationStorage = 0x554;
          inline constexpr uintptr_t ReplicationThroughput = 0x580;
+         inline constexpr uintptr_t AuthorityMode = 0x50c;
          inline constexpr uintptr_t ThrottleLevel = 0x5a4;
          inline constexpr uintptr_t MapTVRemoteToGamepadKeycodes = 0x53c;
          inline constexpr uintptr_t InterpolationThrottling = 0x530;
@@ -197,8 +232,9 @@ namespace Offsets {
 
     namespace Player {
          inline constexpr uintptr_t LocalPlayer = 0x118;
-         inline constexpr uintptr_t AccountAge = 0x394;
          inline constexpr uintptr_t Character = 0x2d0;
+         inline constexpr uintptr_t ModelInstance = 0x2d0;
+         inline constexpr uintptr_t AccountAge = 0x394;
          inline constexpr uintptr_t DisplayName = 0x120;
          inline constexpr uintptr_t HealthDisplayDistance = 0x3d0;
          inline constexpr uintptr_t LocaleId = 0x790;
@@ -239,6 +275,7 @@ namespace Offsets {
          inline constexpr uintptr_t CloudEditPlayerActive = 0x400;
          inline constexpr uintptr_t DevEnableMouseLock = 0x402;
          inline constexpr uintptr_t FollowUserIdReplicated = 0x340;
+         inline constexpr uintptr_t Guest = 0x348;
          inline constexpr uintptr_t InternalCharacterAppearanceLoaded = 0x406;
          inline constexpr uintptr_t InternalSpawnEffectPlayed = 0x407;
          inline constexpr uintptr_t Neutral = 0x409;
@@ -266,13 +303,15 @@ namespace Offsets {
          inline constexpr uintptr_t DataReady = 0x401;
          inline constexpr uintptr_t MaxZoomDistance = 0x3a0;
          inline constexpr uintptr_t MinZoomDistance = 0x3a4;
+         inline constexpr uintptr_t UserId = 0xb8;
     }
 
     namespace BasePart {
          inline constexpr uintptr_t Primitive = 0x178;
-         inline constexpr uintptr_t ClusterNode = 0x1780;
+         inline constexpr uintptr_t ClusterNode = 0x180;
          inline constexpr uintptr_t CastShadow = 0x120;
          inline constexpr uintptr_t Locked = 0x121;
+         inline constexpr uintptr_t Massless = 0x122;
          inline constexpr uintptr_t Reflectance = 0xf4;
          inline constexpr uintptr_t Transparency = 0x118;
          inline constexpr uintptr_t LocalTransparencyModifier = 0xf0;
@@ -284,11 +323,12 @@ namespace Offsets {
 
     namespace Humanoid {
          inline constexpr uintptr_t HumanoidState = 0x8a8;
-         inline constexpr uintptr_t HumanoidRootPart = 0x5d0;
+         inline constexpr uintptr_t HumanoidRootPart = 0x460;
          inline constexpr uintptr_t AutomaticScalingEnabled = 0x1ce;
          inline constexpr uintptr_t AutoRotate = 0x1cd;
          inline constexpr uintptr_t BreakJointsOnDeath = 0x1d0;
          inline constexpr uintptr_t CameraOffset = 0x110;
+         inline constexpr uintptr_t DisplayDistanceType = 0x174;
          inline constexpr uintptr_t DisplayName = 0xa0;
          inline constexpr uintptr_t EvaluateStateMachine = 0x1d1;
          inline constexpr uintptr_t HealthDisplayDistance = 0x17c;
@@ -332,6 +372,7 @@ namespace Offsets {
          inline constexpr uintptr_t MoveDirectionInternal = 0x134;
          inline constexpr uintptr_t Strafe = 0x1d8;
          inline constexpr uintptr_t WalkDirection = 0x14c;
+         inline constexpr uintptr_t NetworkHumanoidState = 0x1b0;
          inline constexpr uintptr_t UsesAvatarCollider = 0x1da;
          inline constexpr uintptr_t LeftLeg = 0x1b8;
          inline constexpr uintptr_t RightLeg = 0x1b8;
@@ -345,18 +386,27 @@ namespace Offsets {
 
     namespace Lighting {
          inline constexpr uintptr_t Sky = 0x1b8;
+         inline constexpr uintptr_t Atmosphere = 0x1c8;
+         inline constexpr uintptr_t Ambient = 0xb8;
          inline constexpr uintptr_t Brightness = 0x104;
+         inline constexpr uintptr_t ClockTime = 0xb0;
+         inline constexpr uintptr_t ColorShift_Bottom = 0xc4;
+         inline constexpr uintptr_t ColorShift_Top = 0xd0;
          inline constexpr uintptr_t EnvironmentDiffuseScale = 0x108;
          inline constexpr uintptr_t EnvironmentSpecularScale = 0x10c;
          inline constexpr uintptr_t ExposureCompensation = 0x110;
+         inline constexpr uintptr_t FogColor = 0xdc;
          inline constexpr uintptr_t FogEnd = 0x118;
          inline constexpr uintptr_t FogStart = 0x11c;
          inline constexpr uintptr_t GeographicLatitude = 0x120;
          inline constexpr uintptr_t GlobalShadows = 0x134;
+         inline constexpr uintptr_t OutdoorAmbient = 0xe8;
          inline constexpr uintptr_t ShadowSoftness = 0x12c;
          inline constexpr uintptr_t PrioritizeLightingQuality = 0x136;
+         inline constexpr uintptr_t ShadowColor = 0xf4;
          inline constexpr uintptr_t Outlines = 0x135;
          inline constexpr uintptr_t AmbientOcclusionIntensity = 0x100;
+         inline constexpr uintptr_t LightAttenuationMode = 0x124;
          inline constexpr uintptr_t ExtendLightRangeTo120 = 0x114;
          inline constexpr uintptr_t SunPosition = 0x168;
          inline constexpr uintptr_t MoonPosition = 0x174;
@@ -374,10 +424,8 @@ namespace Offsets {
     namespace Atmosphere {
          inline constexpr uintptr_t Color = 0xa0;
          inline constexpr uintptr_t Decay = 0xac;
-         inline constexpr uintptr_t Density = 0xb8;
          inline constexpr uintptr_t Glare = 0xbc;
          inline constexpr uintptr_t Haze = 0xc0;
-         inline constexpr uintptr_t Offset = 0xc4;
          inline constexpr uintptr_t StartDistance = 0xc8;
     }
 
@@ -422,6 +470,7 @@ namespace Offsets {
     }
 
     namespace Camera {
+         inline constexpr uintptr_t CameraType = 0x120;
          inline constexpr uintptr_t CFrame = 0xc0;
          inline constexpr uintptr_t FieldOfView = 0x128;
          inline constexpr uintptr_t OrthographicSize = 0x140;
@@ -434,8 +483,8 @@ namespace Offsets {
          inline constexpr uintptr_t HeadScale = 0x130;
          inline constexpr uintptr_t HeadLocked = 0x14c;
          inline constexpr uintptr_t NearPlaneZ = 0x138;
+         inline constexpr uintptr_t FieldOfViewMode = 0x12c;
          inline constexpr uintptr_t ProjectionType = 0x144;
-         inline constexpr uintptr_t OrthographicMode = 0x13c;
          inline constexpr uintptr_t ViewStretch = 0x148;
          inline constexpr uintptr_t focus = 0xf0;
          inline constexpr uintptr_t Rotation = 0xc0;
@@ -443,6 +492,10 @@ namespace Offsets {
          inline constexpr uintptr_t Viewport = 0x284;
          inline constexpr uintptr_t ViewportInt16 = 0x284;
          inline constexpr uintptr_t ViewportSize = 0x2c4;
+    }
+
+    namespace CharacterMesh {
+         inline constexpr uintptr_t BodyPart = 0x130;
     }
 
     namespace ClickDetector {
@@ -487,9 +540,12 @@ namespace Offsets {
          inline constexpr uintptr_t MinDragAngle = 0x27c;
          inline constexpr uintptr_t PhysicalDragClickedPart = 0x1a8;
          inline constexpr uintptr_t GamepadModeSwitchKeyCode = 0x268;
+         inline constexpr uintptr_t PermissionPolicy = 0x280;
          inline constexpr uintptr_t ActivatedCursorIconContent = 0x188;
          inline constexpr uintptr_t ActivatedCursorIcon = 0x188;
          inline constexpr uintptr_t ReferenceInstance = 0x1b8;
+         inline constexpr uintptr_t KeyboardModeSwitchKeyCode = 0x26c;
+         inline constexpr uintptr_t ApplyAtCenterOfMass = 0x298;
     }
 
     namespace GuiObject {
@@ -498,12 +554,8 @@ namespace Offsets {
          inline constexpr uintptr_t AutomaticSize = 0x2f8;
          inline constexpr uintptr_t BackgroundColor3 = 0x2d8;
          inline constexpr uintptr_t BackgroundTransparency = 0x2fc;
-         inline constexpr uintptr_t BorderColor3 = 0x2e4;
          inline constexpr uintptr_t BorderMode = 0x300;
-         inline constexpr uintptr_t BorderSizePixel = 0x304;
-         inline constexpr uintptr_t ClipsDescendants = 0x341;
          inline constexpr uintptr_t Interactable = 0x343;
-         inline constexpr uintptr_t LayoutOrder = 0x314;
          inline constexpr uintptr_t Position = 0x2a8;
          inline constexpr uintptr_t Rotation = 0x32c;
          inline constexpr uintptr_t Selectable = 0x344;
@@ -523,6 +575,7 @@ namespace Offsets {
          inline constexpr uintptr_t NextSelectionRight = 0x278;
          inline constexpr uintptr_t Sink = 0x334;
          inline constexpr uintptr_t NextSelectionDown = 0x258;
+         inline constexpr uintptr_t NextSelectionLeft = 0x268;
          inline constexpr uintptr_t DragStoppedConnectionCount = 0x30c;
          inline constexpr uintptr_t MouseLeaveConnectionCount = 0x31c;
          inline constexpr uintptr_t MouseWheelBackwardConnectionCount = 0x324;
@@ -551,7 +604,6 @@ namespace Offsets {
     namespace Model {
          inline constexpr uintptr_t PrimaryPart = 0xc0;
          inline constexpr uintptr_t ModelMeshCFrame = 0x100;
-         inline constexpr uintptr_t LevelOfDetail = 0x13c;
          inline constexpr uintptr_t SlimNormalizationData = 0xf0;
          inline constexpr uintptr_t WorldPivot = 0xf8;
          inline constexpr uintptr_t ModelMeshData = 0xe0;
@@ -565,15 +617,50 @@ namespace Offsets {
     }
 
     namespace ParticleEmitter {
+         inline constexpr uintptr_t Brightness = 0x544;
+         inline constexpr uintptr_t Drag = 0x548;
          inline constexpr uintptr_t LightEmission = 0x560;
          inline constexpr uintptr_t LightInfluence = 0x564;
+         inline constexpr uintptr_t Rate = 0x570;
          inline constexpr uintptr_t TimeScale = 0x584;
          inline constexpr uintptr_t VelocityInheritance = 0x588;
          inline constexpr uintptr_t ZOffset = 0x58c;
+         inline constexpr uintptr_t FlipbookSizeY = 0x55c;
+         inline constexpr uintptr_t FlipbookStartRandom = 0x593;
+         inline constexpr uintptr_t Squash = 0x2a0;
+         inline constexpr uintptr_t Color = 0x420;
+         inline constexpr uintptr_t Speed = 0x524;
+         inline constexpr uintptr_t DetailRotSpeed = 0x4f4;
+         inline constexpr uintptr_t Rotation = 0x51c;
+         inline constexpr uintptr_t Lifetime = 0x50c;
          inline constexpr uintptr_t ShapeInOut = 0x578;
+         inline constexpr uintptr_t EmissionDirection = 0x54c;
+         inline constexpr uintptr_t FlipbookLayout = 0x550;
+         inline constexpr uintptr_t SpreadAngle = 0x52c;
+         inline constexpr uintptr_t Transparency = 0x2e0;
          inline constexpr uintptr_t Size = 0x260;
+         inline constexpr uintptr_t WindAffectsDrag = 0x596;
          inline constexpr uintptr_t Shape = 0x574;
+         inline constexpr uintptr_t WarpRotSpeed = 0x534;
+         inline constexpr uintptr_t WarpRotation = 0x53c;
+         inline constexpr uintptr_t Acceleration = 0x4e8;
+         inline constexpr uintptr_t FlipbookMode = 0x554;
+         inline constexpr uintptr_t Enabled = 0x591;
+         inline constexpr uintptr_t FlipbookFramerate = 0x504;
+         inline constexpr uintptr_t FlipbookBlendFrames = 0x592;
+         inline constexpr uintptr_t LockedToPart = 0x594;
+         inline constexpr uintptr_t RotSpeed = 0x514;
+         inline constexpr uintptr_t ShapePartial = 0x57c;
          inline constexpr uintptr_t AlphaErosion = 0xa0;
+         inline constexpr uintptr_t Texture = 0x498;
+         inline constexpr uintptr_t TextureContent = 0x498;
+         inline constexpr uintptr_t DetailEnabled = 0x590;
+         inline constexpr uintptr_t DetailContent = 0x468;
+         inline constexpr uintptr_t DetailRotation = 0x4fc;
+         inline constexpr uintptr_t WarpEnabled = 0x595;
+         inline constexpr uintptr_t WarpContent = 0x4c8;
+         inline constexpr uintptr_t FlipbookSizeX = 0x558;
+         inline constexpr uintptr_t Orientation = 0x56c;
          inline constexpr uintptr_t LocalTransparencyModifier = 0x568;
     }
 
@@ -599,6 +686,7 @@ namespace Offsets {
          inline constexpr uintptr_t IsPaused = 0x118;
          inline constexpr uintptr_t AcousticSimulationEnabled = 0x114;
          inline constexpr uintptr_t SoundGroup = 0xd0;
+         inline constexpr uintptr_t UsageContextPermission = 0x10c;
          inline constexpr uintptr_t EmitterSize = 0x104;
          inline constexpr uintptr_t MaxDistance = 0x100;
          inline constexpr uintptr_t MinDistance = 0x104;
@@ -609,6 +697,7 @@ namespace Offsets {
     namespace WeldConstraint {
          inline constexpr uintptr_t Part0 = 0xa0;
          inline constexpr uintptr_t Part1 = 0xb0;
+         inline constexpr uintptr_t State = 0xc0;
          inline constexpr uintptr_t Enabled = 0xc0;
     }
 
@@ -635,6 +724,8 @@ namespace Offsets {
          inline constexpr uintptr_t CelestialBodiesShown = 0x238;
          inline constexpr uintptr_t Setup = 0x42fb470;
          inline constexpr uintptr_t SetupEnd = 0x42fca63;
+         inline constexpr uintptr_t AdvSky = 0x4304a70;
+         inline constexpr uintptr_t DrawEnd = 0x4306bb0;
     }
 
     namespace SpecialMesh {
@@ -651,6 +742,13 @@ namespace Offsets {
          inline constexpr uintptr_t Spread = 0xa4;
     }
 
+    namespace Team {
+         inline constexpr uintptr_t TeamColor = 0xa0;
+         inline constexpr uintptr_t ChildOrder = 0x98;
+         inline constexpr uintptr_t Score = 0x9c;
+         inline constexpr uintptr_t BrickColor = 0xa0;
+    }
+
     namespace Terrain {
          inline constexpr uintptr_t GrassLength = 0x218;
          inline constexpr uintptr_t WaterColor = 0x208;
@@ -659,6 +757,7 @@ namespace Offsets {
          inline constexpr uintptr_t WaterWaveSize = 0x228;
          inline constexpr uintptr_t WaterWaveSpeed = 0x22c;
          inline constexpr uintptr_t ExpandedTerrainResolved = 0x231;
+         inline constexpr uintptr_t SmoothVoxelsUpgraded = 0x232;
          inline constexpr uintptr_t Decoration = 0x230;
          inline constexpr uintptr_t AcquisitionMethod = 0x214;
          inline constexpr uintptr_t LastUsedModificationMethod = 0x21c;
@@ -673,13 +772,6 @@ namespace Offsets {
          inline constexpr uintptr_t Modal = 0x6ad;
          inline constexpr uintptr_t RichText = 0xda5;
          inline constexpr uintptr_t Selected = 0x6ae;
-         inline constexpr uintptr_t Text = 0xd38;
-         inline constexpr uintptr_t TextColor3 = 0xd68;
-         inline constexpr uintptr_t TextDirection = 0xd88;
-         inline constexpr uintptr_t TextScaled = 0xda7;
-         inline constexpr uintptr_t TextSize = 0xd8c;
-         inline constexpr uintptr_t TextStrokeColor3 = 0xd74;
-         inline constexpr uintptr_t TextStrokeTransparency = 0xd90;
          inline constexpr uintptr_t TextTransparency = 0xd94;
          inline constexpr uintptr_t TextTruncate = 0xd98;
          inline constexpr uintptr_t TextWrapped = 0xda8;
@@ -689,7 +781,6 @@ namespace Offsets {
          inline constexpr uintptr_t LocalizationMatchIdentifier = 0xcd8;
          inline constexpr uintptr_t FontFace = 0xd58;
          inline constexpr uintptr_t Confidential = 0xda4;
-         inline constexpr uintptr_t TextFits = 0xda6;
          inline constexpr uintptr_t OpenTypeFeatures = 0xd60;
     }
 
@@ -724,6 +815,9 @@ namespace Offsets {
          inline constexpr uintptr_t Enabled = 0x4b1;
          inline constexpr uintptr_t Grip = 0x480;
          inline constexpr uintptr_t GripForward = 0x488;
+         inline constexpr uintptr_t GripPos = 0x4a4;
+         inline constexpr uintptr_t GripRight = 0x480;
+         inline constexpr uintptr_t GripUp = 0x484;
          inline constexpr uintptr_t ManualActivationOnly = 0x4b2;
          inline constexpr uintptr_t RequiresHandle = 0x4b3;
          inline constexpr uintptr_t ToolTip = 0x460;
@@ -732,7 +826,6 @@ namespace Offsets {
 
     namespace VehicleSeat {
          inline constexpr uintptr_t MaxSpeed = 0x208;
-         inline constexpr uintptr_t Occupant = 0x1f0;
          inline constexpr uintptr_t SteerFloat = 0x20c;
          inline constexpr uintptr_t ThrottleFloat = 0x210;
          inline constexpr uintptr_t Torque = 0x214;
@@ -783,7 +876,6 @@ namespace Offsets {
          inline constexpr uintptr_t WaistRangeMax = 0x860;
          inline constexpr uintptr_t WaistTposeAdjustment = 0x638;
          inline constexpr uintptr_t Spine = 0x1f8;
-         inline constexpr uintptr_t RightToeBaseTposeAdjustment = 0x578;
          inline constexpr uintptr_t RightKneeRangeMin = 0x7dc;
          inline constexpr uintptr_t SpineRangeMax = 0x848;
          inline constexpr uintptr_t ChestRangeMin = 0x674;
@@ -851,15 +943,6 @@ namespace Offsets {
          inline constexpr uintptr_t RightHipRangeMax = 0x7b8;
          inline constexpr uintptr_t RightHipTposeAdjustment = 0x4e8;
          inline constexpr uintptr_t RightKneeRangeMax = 0x7d0;
-         inline constexpr uintptr_t RightAnkle = 0x168;
-         inline constexpr uintptr_t RightAnkleRangeMin = 0x77c;
-         inline constexpr uintptr_t RightAnkleRangeMax = 0x770;
-         inline constexpr uintptr_t RightAnkleSize = 0x8a4;
-         inline constexpr uintptr_t RightAnkleTposeAdjustment = 0x458;
-         inline constexpr uintptr_t RightToeBase = 0x1c8;
-         inline constexpr uintptr_t RightToeBaseRangeMin = 0x80c;
-         inline constexpr uintptr_t RightToeBaseRangeMax = 0x800;
-         inline constexpr uintptr_t RightToeBaseSize = 0x8bc;
     }
 
     namespace NavigationPathFollower {
@@ -874,8 +957,10 @@ namespace Offsets {
          inline constexpr uintptr_t CorrodedMetalName = 0x1d0;
          inline constexpr uintptr_t CeramicTilesName = 0x150;
          inline constexpr uintptr_t AsphaltName = 0xb0;
+         inline constexpr uintptr_t IceName = 0x2f0;
          inline constexpr uintptr_t MetalName = 0x390;
          inline constexpr uintptr_t WoodName = 0x570;
+         inline constexpr uintptr_t PlasticName = 0x430;
          inline constexpr uintptr_t WoodPlanksName = 0x590;
          inline constexpr uintptr_t CrackedLavaName = 0x1f0;
          inline constexpr uintptr_t SlateName = 0x510;
@@ -891,8 +976,8 @@ namespace Offsets {
          inline constexpr uintptr_t BrickName = 0xf0;
          inline constexpr uintptr_t ConcreteName = 0x1b0;
          inline constexpr uintptr_t DiamondPlateName = 0x210;
-         inline constexpr uintptr_t FabricName = 0x230;
          inline constexpr uintptr_t GlacierName = 0x270;
+         inline constexpr uintptr_t GrassName = 0x2b0;
          inline constexpr uintptr_t LeafyGrassName = 0x310;
          inline constexpr uintptr_t LimestoneName = 0x350;
          inline constexpr uintptr_t MarbleName = 0x370;
@@ -956,7 +1041,6 @@ namespace Offsets {
          inline constexpr uintptr_t PointerIndex = 0x140;
          inline constexpr uintptr_t Down = 0x130;
          inline constexpr uintptr_t Right = 0x154;
-         inline constexpr uintptr_t Backward = 0x12c;
     }
 
     namespace UICorner {
@@ -1066,6 +1150,18 @@ namespace Offsets {
          inline constexpr uintptr_t WidthScale = 0xe0;
     }
 
+    namespace AlignOrientation {
+         inline constexpr uintptr_t Mode = 0x194;
+         inline constexpr uintptr_t ReactionTorqueEnabled = 0x19d;
+         inline constexpr uintptr_t CFrame = 0x158;
+         inline constexpr uintptr_t MaxAngularVelocity = 0x18c;
+         inline constexpr uintptr_t PrimaryAxisOnly = 0x19c;
+         inline constexpr uintptr_t Responsiveness = 0x198;
+         inline constexpr uintptr_t RigidityEnabled = 0x19e;
+         inline constexpr uintptr_t AlignType = 0x188;
+         inline constexpr uintptr_t MaxTorque = 0x190;
+    }
+
     namespace ViewportFrame {
          inline constexpr uintptr_t ImageTransparency = 0x6dc;
          inline constexpr uintptr_t ImageColor3 = 0x6b4;
@@ -1086,6 +1182,7 @@ namespace Offsets {
          inline constexpr uintptr_t LineJoinMode = 0xd4;
          inline constexpr uintptr_t Enabled = 0xe8;
          inline constexpr uintptr_t ApplyStrokeMode = 0xcc;
+         inline constexpr uintptr_t Color = 0xb8;
          inline constexpr uintptr_t Transparency = 0xe0;
     }
 
@@ -1109,7 +1206,6 @@ namespace Offsets {
          inline constexpr uintptr_t CharacterWalkSpeed = 0xdc;
          inline constexpr uintptr_t AutoJumpEnabled = 0x119;
          inline constexpr uintptr_t CharacterMaxSlopeAngle = 0xd8;
-         inline constexpr uintptr_t CameraMode = 0xcc;
          inline constexpr uintptr_t LoadCharacterLayeredClothing = 0x104;
          inline constexpr uintptr_t DevComputerMovementMode = 0xe8;
          inline constexpr uintptr_t CharacterJumpHeight = 0xd0;
@@ -1122,12 +1218,11 @@ namespace Offsets {
          inline constexpr uintptr_t EnableDynamicHeads = 0xf4;
          inline constexpr uintptr_t UseImprovedCharacterEvents = 0x114;
          inline constexpr uintptr_t PlayerModuleStatus = 0x110;
+         inline constexpr uintptr_t DevTouchCameraMovementMode = 0xec;
          inline constexpr uintptr_t CameraMaxZoomDistance = 0xc4;
-         inline constexpr uintptr_t CameraMinZoomDistance = 0xc8;
          inline constexpr uintptr_t EnableMouseLockOption = 0x11e;
          inline constexpr uintptr_t UserEmotesEnabled = 0x120;
          inline constexpr uintptr_t CharacterUseJumpPower = 0x11b;
-         inline constexpr uintptr_t CharacterJumpPower = 0xd4;
          inline constexpr uintptr_t AvatarJointUpgrade = 0xc0;
          inline constexpr uintptr_t AvatarJointUpgrade_SerializedRollout = 0xc0;
          inline constexpr uintptr_t DevCameraOcclusionMode = 0xe0;
@@ -1145,27 +1240,15 @@ namespace Offsets {
          inline constexpr uintptr_t EnableFallbackAudioInput = 0x125;
     }
 
-    namespace HingeConstraint {
-         inline constexpr uintptr_t MotorMaxTorque = 0x170;
-         inline constexpr uintptr_t Radius = 0x174;
-         inline constexpr uintptr_t ServoMaxTorque = 0x17c;
-         inline constexpr uintptr_t AngularVelocity = 0x164;
-         inline constexpr uintptr_t TargetAngle = 0x180;
-         inline constexpr uintptr_t UpperAngle = 0x184;
-         inline constexpr uintptr_t AngularResponsiveness = 0x15c;
-         inline constexpr uintptr_t AngularSpeed = 0x160;
-         inline constexpr uintptr_t MotorMaxAcceleration = 0x16c;
-         inline constexpr uintptr_t LowerAngle = 0x168;
-         inline constexpr uintptr_t Restitution = 0x178;
-         inline constexpr uintptr_t ActuatorType = 0x158;
-         inline constexpr uintptr_t SoftlockServoUponReachingTarget = 0x189;
-    }
-
     namespace PathfindingLink {
          inline constexpr uintptr_t Label = 0xa0;
          inline constexpr uintptr_t Attachment0 = 0xc0;
          inline constexpr uintptr_t Attachment1 = 0xd0;
          inline constexpr uintptr_t IsBidirectional = 0xe0;
+    }
+
+    namespace RayValue {
+         inline constexpr uintptr_t Value = 0xa0;
     }
 
     namespace SpawnLocation {
@@ -1266,23 +1349,12 @@ namespace Offsets {
          inline constexpr uintptr_t BackendAccoutrementState = 0xd0;
     }
 
-    namespace Fire {
-         inline constexpr uintptr_t LocalTransparencyModifier = 0xb8;
-         inline constexpr uintptr_t heat_xml = 0xc0;
-         inline constexpr uintptr_t size_xml = 0xc4;
-         inline constexpr uintptr_t size = 0xc4;
-         inline constexpr uintptr_t TimeScale = 0xbc;
-         inline constexpr uintptr_t Color = 0xa0;
-         inline constexpr uintptr_t Heat = 0xc0;
-         inline constexpr uintptr_t Size = 0xc4;
-         inline constexpr uintptr_t Enabled = 0xc8;
-    }
-
     namespace StarterGui {
          inline constexpr uintptr_t RtlTextSupport = 0x178;
          inline constexpr uintptr_t InteractionMode = 0x174;
          inline constexpr uintptr_t VirtualCursorMode = 0x180;
          inline constexpr uintptr_t ScreenOrientation = 0x17c;
+         inline constexpr uintptr_t ShowDevelopmentGui = 0x186;
          inline constexpr uintptr_t ResetPlayerGuiOnSpawn = 0x185;
          inline constexpr uintptr_t ProcessUserInput = 0x184;
          inline constexpr uintptr_t ClipsDescendantsSupportsRotation = 0x170;
@@ -1309,6 +1381,7 @@ namespace Offsets {
          inline constexpr uintptr_t WalkAnimationOverride = 0x160;
          inline constexpr uintptr_t Dance3EmoteOverride = 0x100;
          inline constexpr uintptr_t CustomIdleAlt1AnimationId = 0xb8;
+         inline constexpr uintptr_t AnimationPacksMode = 0x174;
          inline constexpr uintptr_t CustomIdleAlt2AnimationId = 0xc0;
          inline constexpr uintptr_t AnimationClipsMode = 0x170;
          inline constexpr uintptr_t IdleAltAnimationOverride = 0x118;
@@ -1319,7 +1392,6 @@ namespace Offsets {
          inline constexpr uintptr_t SwimAnimationOverride = 0x150;
          inline constexpr uintptr_t MoodAnimationOverride = 0x138;
          inline constexpr uintptr_t CustomRunAnimationId = 0xd8;
-         inline constexpr uintptr_t RunAnimationOverride = 0x148;
          inline constexpr uintptr_t SwimAnimationOverrideStorage = 0x150;
          inline constexpr uintptr_t CheerEmoteOverride = 0x98;
          inline constexpr uintptr_t CustomJumpAnimationId = 0xd0;
@@ -1328,7 +1400,6 @@ namespace Offsets {
          inline constexpr uintptr_t CustomSwimIdleAnimationId = 0xe8;
          inline constexpr uintptr_t SwimIdleAnimationOverride = 0x158;
          inline constexpr uintptr_t ClimbAnimationOverride = 0xa0;
-         inline constexpr uintptr_t RunAnimationOverrideStorage = 0x148;
          inline constexpr uintptr_t JumpAnimationOverrideStorage = 0x128;
          inline constexpr uintptr_t IdleAltAnimationOverrideStorage = 0x118;
          inline constexpr uintptr_t SwimIdleAnimationOverrideStorage = 0x158;
@@ -1383,6 +1454,7 @@ namespace Offsets {
          inline constexpr uintptr_t CoreUISafeAreaInsetTopLeft = 0x108;
          inline constexpr uintptr_t ScreenContextTopbarInset = 0xe0;
          inline constexpr uintptr_t CoreEffectFolder = 0xb0;
+         inline constexpr uintptr_t CoreGuiFolder = 0xc0;
          inline constexpr uintptr_t CoreGuiNavigationEnabled = 0x440;
          inline constexpr uintptr_t MenuIsOpen = 0x135;
          inline constexpr uintptr_t DisplayScalingMode = 0x128;
@@ -1421,8 +1493,6 @@ namespace Offsets {
 
     namespace SlidingBallConstraint {
          inline constexpr uintptr_t MotorMaxAcceleration = 0x164;
-         inline constexpr uintptr_t TargetPosition = 0x17c;
-         inline constexpr uintptr_t ServoMaxForce = 0x170;
          inline constexpr uintptr_t SoftlockServoUponReachingTarget = 0x189;
          inline constexpr uintptr_t Size = 0x174;
          inline constexpr uintptr_t Speed = 0x178;
@@ -1463,11 +1533,22 @@ namespace Offsets {
          inline constexpr uintptr_t AutoButtonColor = 0x6ac;
          inline constexpr uintptr_t MouseButton2ClickConnectionCount = 0x69c;
          inline constexpr uintptr_t Modal = 0x6ad;
+         inline constexpr uintptr_t PressHapticEffect = 0x678;
          inline constexpr uintptr_t HoverHapticEffect = 0x668;
          inline constexpr uintptr_t MouseButton1UpConnectionCount = 0x698;
+         inline constexpr uintptr_t MouseButton2UpConnectionCount = 0x6a4;
          inline constexpr uintptr_t MouseButton1ClickConnectionCount = 0x690;
          inline constexpr uintptr_t MouseButton1DownConnectionCount = 0x694;
          inline constexpr uintptr_t MouseButton2DownConnectionCount = 0x6a0;
+    }
+
+    namespace TestResult {
+         inline constexpr uintptr_t PassedChecks = 0x104;
+         inline constexpr uintptr_t FailedChecks = 0x100;
+         inline constexpr uintptr_t SuiteName = 0x78;
+         inline constexpr uintptr_t TestId = 0x98;
+         inline constexpr uintptr_t TestName = 0xb8;
+         inline constexpr uintptr_t Status = 0x108;
     }
 
     namespace AvatarBodyRules {
@@ -1544,7 +1625,6 @@ namespace Offsets {
          inline constexpr uintptr_t CustomShirtAccessoryId = 0xf0;
          inline constexpr uintptr_t TShirtAccessoryOverride = 0x150;
          inline constexpr uintptr_t PantsAccessoryOverride = 0x128;
-         inline constexpr uintptr_t SweaterAccessoryOverride = 0x148;
          inline constexpr uintptr_t CustomShortsAccessoryEnabled = 0x175;
          inline constexpr uintptr_t ClassicShirtOverride = 0xa0;
          inline constexpr uintptr_t CustomClassicPantsAccessoryId = 0xb0;
@@ -1556,7 +1636,6 @@ namespace Offsets {
          inline constexpr uintptr_t CustomClassicPantsAccessoryEnabled = 0x16c;
          inline constexpr uintptr_t CustomClothingMode = 0x168;
          inline constexpr uintptr_t CustomClassicTShirtsAccessoryId = 0xc0;
-         inline constexpr uintptr_t SweaterAccessoryOverrideStorage = 0x148;
          inline constexpr uintptr_t DressSkirtAccessoryOverride = 0x110;
          inline constexpr uintptr_t LimitBounds = 0x158;
          inline constexpr uintptr_t LeftShoeAccessoryOverride = 0x120;
@@ -1595,6 +1674,7 @@ namespace Offsets {
          inline constexpr uintptr_t AlwaysOnTop = 0x58d;
          inline constexpr uintptr_t Brightness = 0x570;
          inline constexpr uintptr_t CurrentDistance = 0x574;
+         inline constexpr uintptr_t PlayerToHideFrom = 0x518;
          inline constexpr uintptr_t Size = 0x528;
          inline constexpr uintptr_t SizeOffset = 0x568;
          inline constexpr uintptr_t StudsOffsetWorldSpace = 0x55c;
@@ -1603,15 +1683,6 @@ namespace Offsets {
 
     namespace NumberPose {
          inline constexpr uintptr_t Value = 0xb8;
-    }
-
-    namespace UIPageLayout {
-         inline constexpr uintptr_t TweenTime = 0x160;
-         inline constexpr uintptr_t EasingDirection = 0x158;
-         inline constexpr uintptr_t GamepadInputEnabled = 0x166;
-         inline constexpr uintptr_t TouchInputEnabled = 0x168;
-         inline constexpr uintptr_t Animated = 0x164;
-         inline constexpr uintptr_t Circular = 0x165;
     }
 
     namespace KeyframeMarker {
@@ -1678,7 +1749,6 @@ namespace Offsets {
 
     namespace ProximityPrompt {
          inline constexpr uintptr_t ClickablePrompt = 0x13d;
-         inline constexpr uintptr_t KeyboardKeyCode = 0x12c;
          inline constexpr uintptr_t MaxIndicatorDistance = 0x134;
          inline constexpr uintptr_t Exclusivity = 0x120;
          inline constexpr uintptr_t GamepadKeyCode = 0x124;
@@ -1701,7 +1771,6 @@ namespace Offsets {
          inline constexpr uintptr_t WinchEnabled = 0x174;
          inline constexpr uintptr_t Length = 0x158;
          inline constexpr uintptr_t Restitution = 0x15c;
-         inline constexpr uintptr_t WinchTarget = 0x170;
     }
 
     namespace AudioReverb {
@@ -1714,9 +1783,7 @@ namespace Offsets {
          inline constexpr uintptr_t DecayTime = 0x124;
          inline constexpr uintptr_t EarlyDelayTime = 0x134;
          inline constexpr uintptr_t LateDelayTime = 0x13c;
-         inline constexpr uintptr_t HighCutFrequency = 0x138;
          inline constexpr uintptr_t LowShelfFrequency = 0x140;
-         inline constexpr uintptr_t LowShelfGain = 0x144;
     }
 
     namespace Keyframe {
@@ -1766,6 +1833,14 @@ namespace Offsets {
          inline constexpr uintptr_t Color = 0xb8;
     }
 
+    namespace TerrainDetail {
+         inline constexpr uintptr_t TexturePack = 0x1a0;
+         inline constexpr uintptr_t EmissiveMaskContent = 0xd0;
+         inline constexpr uintptr_t NormalMapContent = 0x130;
+         inline constexpr uintptr_t MetalnessMapContent = 0x100;
+         inline constexpr uintptr_t ColorMapContent = 0xa0;
+    }
+
     namespace AuroraService {
          inline constexpr uintptr_t RollbackOffset = 0xd4;
          inline constexpr uintptr_t LockStepIdOffset = 0xdd;
@@ -1781,7 +1856,11 @@ namespace Offsets {
          inline constexpr uintptr_t BackgroundTransparency = 0xa0;
          inline constexpr uintptr_t AbsoluteSize = 0x104;
          inline constexpr uintptr_t AbsolutePosition = 0xfc;
+         inline constexpr uintptr_t BackgroundColor3 = 0xc0;
+         inline constexpr uintptr_t HoverBackgroundColor3 = 0xcc;
          inline constexpr uintptr_t TextSize = 0xb0;
+         inline constexpr uintptr_t TextColor3 = 0xe4;
+         inline constexpr uintptr_t SelectedTabTextColor3 = 0xd8;
          inline constexpr uintptr_t TextStrokeColor3 = 0xf0;
     }
 
@@ -1800,6 +1879,7 @@ namespace Offsets {
          inline constexpr uintptr_t PrefixTextInternal = 0x140;
          inline constexpr uintptr_t OriginalText = 0x100;
          inline constexpr uintptr_t ForModeration = 0x2b4;
+         inline constexpr uintptr_t Text = 0x1e0;
          inline constexpr uintptr_t PresetChatVersion = 0x160;
          inline constexpr uintptr_t TextChannel = 0x280;
          inline constexpr uintptr_t ChatActionType = 0xa0;
@@ -1816,6 +1896,7 @@ namespace Offsets {
          inline constexpr uintptr_t BubbleChatMessageProperties = 0x260;
          inline constexpr uintptr_t ChatWindowMessageProperties = 0x270;
          inline constexpr uintptr_t Metadata = 0xe0;
+         inline constexpr uintptr_t Translation = 0x220;
          inline constexpr uintptr_t TextInternal = 0x200;
          inline constexpr uintptr_t TranslationInternal = 0x240;
          inline constexpr uintptr_t Verified = 0x2b7;
@@ -1824,18 +1905,14 @@ namespace Offsets {
 
     namespace NavigationMeshConfiguration {
          inline constexpr uintptr_t AgentMaxSlopeAngle = 0xbc;
-         inline constexpr uintptr_t AgentHeight = 0xb8;
-         inline constexpr uintptr_t AgentRadius = 0xc4;
          inline constexpr uintptr_t AgentMaxStepHeight = 0xc0;
     }
 
     namespace AlignPosition {
          inline constexpr uintptr_t ReactionForceEnabled = 0x189;
          inline constexpr uintptr_t Responsiveness = 0x184;
-         inline constexpr uintptr_t MaxVelocity = 0x17c;
          inline constexpr uintptr_t Mode = 0x180;
          inline constexpr uintptr_t ForceLimitMode = 0x170;
-         inline constexpr uintptr_t ForceRelativeTo = 0x174;
          inline constexpr uintptr_t MaxAxesForce = 0x158;
          inline constexpr uintptr_t MaxForce = 0x178;
     }
@@ -1897,16 +1974,12 @@ namespace Offsets {
 
     namespace Stats {
          inline constexpr uintptr_t SceneTriangleCount = 0x1f4;
-         inline constexpr uintptr_t ShadowsTriangleCount = 0x20c;
          inline constexpr uintptr_t UI2DTriangleCount = 0x1fc;
          inline constexpr uintptr_t FrameTime = 0x1e8;
          inline constexpr uintptr_t RenderCPUFrameTime = 0x1ec;
          inline constexpr uintptr_t RenderGPUFrameTime = 0x1f0;
          inline constexpr uintptr_t SceneDrawcallCount = 0x1f8;
          inline constexpr uintptr_t UI2DDrawcallCount = 0x200;
-         inline constexpr uintptr_t UI3DTriangleCount = 0x204;
-         inline constexpr uintptr_t UI3DDrawcallCount = 0x208;
-         inline constexpr uintptr_t ShadowsDrawcallCount = 0x210;
     }
 
     namespace NavigationLink {
@@ -1920,8 +1993,6 @@ namespace Offsets {
          inline constexpr uintptr_t LegacyCollisionMode = 0xb4;
          inline constexpr uintptr_t TouchAndQueryDetectionMode = 0xb8;
          inline constexpr uintptr_t BodyPartsCollidableOnDeath = 0xbc;
-         inline constexpr uintptr_t HitboxSize = 0x98;
-         inline constexpr uintptr_t SingleColliderSize = 0xa4;
          inline constexpr uintptr_t CollisionMode = 0xb0;
          inline constexpr uintptr_t HitAndTouchDetectionMode = 0xb8;
     }
@@ -1949,11 +2020,6 @@ namespace Offsets {
          inline constexpr uintptr_t Enabled = 0x98;
     }
 
-    namespace NavigationModifier {
-         inline constexpr uintptr_t Mode = 0xbc;
-         inline constexpr uintptr_t ClearanceScale = 0xb8;
-    }
-
     namespace AvatarAccessoryRules {
          inline constexpr uintptr_t BackAccessoryOverride = 0x98;
          inline constexpr uintptr_t BackAccessoryOverrideStorage = 0x98;
@@ -1964,9 +2030,8 @@ namespace Offsets {
          inline constexpr uintptr_t CustomFrontAccessoryId = 0xb0;
          inline constexpr uintptr_t NeckAccessoryOverride = 0x100;
          inline constexpr uintptr_t CustomBackAccessoryId = 0xa0;
-         inline constexpr uintptr_t CustomBackAccessoryEnabled = 0x130;
+         inline constexpr uintptr_t CustomAccessoryMode = 0x128;
          inline constexpr uintptr_t AccessoryMode = 0x124;
-         inline constexpr uintptr_t LimitMethod = 0x12c;
          inline constexpr uintptr_t CustomHairAccessoryId = 0xb8;
          inline constexpr uintptr_t FaceAccessoryOverrideStorage = 0xe0;
          inline constexpr uintptr_t WaistAccessoryOverrideStorage = 0x110;
@@ -2030,6 +2095,23 @@ namespace Offsets {
          inline constexpr uintptr_t Shadows = 0xb9;
     }
 
+    namespace LodDataEntity {
+         inline constexpr uintptr_t TranscoderStatus = 0x144;
+         inline constexpr uintptr_t EntitySource = 0xc0;
+         inline constexpr uintptr_t SlimAnimationSource = 0xd0;
+         inline constexpr uintptr_t TranscoderFailureReason = 0xa0;
+    }
+
+    namespace UIPageLayout {
+         inline constexpr uintptr_t EasingDirection = 0x158;
+         inline constexpr uintptr_t Padding = 0x150;
+         inline constexpr uintptr_t GamepadInputEnabled = 0x166;
+         inline constexpr uintptr_t TouchInputEnabled = 0x168;
+         inline constexpr uintptr_t Animated = 0x164;
+         inline constexpr uintptr_t Circular = 0x165;
+         inline constexpr uintptr_t ScrollWheelInputEnabled = 0x167;
+    }
+
     namespace DigitsRigDescription {
          inline constexpr uintptr_t Ring1 = 0x128;
          inline constexpr uintptr_t Middle2 = 0xd8;
@@ -2042,7 +2124,6 @@ namespace Offsets {
          inline constexpr uintptr_t Index3 = 0xb8;
          inline constexpr uintptr_t Middle3 = 0xe8;
          inline constexpr uintptr_t Ring2 = 0x138;
-         inline constexpr uintptr_t Ring3 = 0x148;
          inline constexpr uintptr_t Pinky1 = 0xf8;
          inline constexpr uintptr_t Pinky2 = 0x108;
          inline constexpr uintptr_t Pinky3 = 0x118;
@@ -2058,11 +2139,14 @@ namespace Offsets {
          inline constexpr uintptr_t Enabled = 0x108;
          inline constexpr uintptr_t WidthScale = 0x104;
          inline constexpr uintptr_t TextChannelDisplayMode = 0xfc;
+         inline constexpr uintptr_t TextColor3 = 0xcc;
          inline constexpr uintptr_t BackgroundTransparency = 0xa0;
          inline constexpr uintptr_t TextStrokeTransparency = 0xb8;
          inline constexpr uintptr_t HeightScale = 0xf4;
          inline constexpr uintptr_t TextSize = 0xb0;
          inline constexpr uintptr_t VerticalAlignment = 0x100;
+         inline constexpr uintptr_t BackgroundColor3 = 0xc0;
+         inline constexpr uintptr_t TextStrokeColor3 = 0xd8;
     }
 
     namespace TextBox {
@@ -2070,8 +2154,10 @@ namespace Offsets {
          inline constexpr uintptr_t TextInputType = 0xb3c;
          inline constexpr uintptr_t ShouldEmitTabEvents = 0xb60;
          inline constexpr uintptr_t LocalizationMatchedSourceText = 0xa70;
+         inline constexpr uintptr_t TextStrokeColor3 = 0xb18;
          inline constexpr uintptr_t PlaceholderColor3 = 0xb00;
          inline constexpr uintptr_t ShouldEmitReturnEvents = 0xb5f;
+         inline constexpr uintptr_t TextFits = 0xb64;
          inline constexpr uintptr_t HasFocus = 0xb5a;
          inline constexpr uintptr_t MultiLine = 0xb5c;
          inline constexpr uintptr_t PlaceholderText = 0xab0;
@@ -2083,6 +2169,10 @@ namespace Offsets {
          inline constexpr uintptr_t ContentText = 0xa30;
          inline constexpr uintptr_t ReturnKeyType = 0xb30;
          inline constexpr uintptr_t LocalizationMatchIdentifier = 0xa50;
+         inline constexpr uintptr_t TextColor3 = 0xb0c;
+         inline constexpr uintptr_t TextDirection = 0xb38;
+         inline constexpr uintptr_t TextScaled = 0xb65;
+         inline constexpr uintptr_t TextSize = 0xb40;
          inline constexpr uintptr_t ShouldEmitUpAndDownArrowEvents = 0xb61;
     }
 
@@ -2090,9 +2180,22 @@ namespace Offsets {
          inline constexpr uintptr_t EnableSkinning = 0x150;
     }
 
+    namespace HingeConstraint {
+         inline constexpr uintptr_t Radius = 0x174;
+         inline constexpr uintptr_t AngularVelocity = 0x164;
+         inline constexpr uintptr_t TargetAngle = 0x180;
+         inline constexpr uintptr_t UpperAngle = 0x184;
+         inline constexpr uintptr_t AngularResponsiveness = 0x15c;
+         inline constexpr uintptr_t AngularSpeed = 0x160;
+         inline constexpr uintptr_t MotorMaxAcceleration = 0x16c;
+         inline constexpr uintptr_t LowerAngle = 0x168;
+         inline constexpr uintptr_t Restitution = 0x178;
+         inline constexpr uintptr_t ActuatorType = 0x158;
+         inline constexpr uintptr_t SoftlockServoUponReachingTarget = 0x189;
+    }
+
     namespace BodyAngularVelocity {
          inline constexpr uintptr_t AngularVelocity = 0x270;
-         inline constexpr uintptr_t P = 0x288;
          inline constexpr uintptr_t angularvelocity = 0x270;
     }
 
@@ -2101,27 +2204,29 @@ namespace Offsets {
          inline constexpr uintptr_t IsNewExpForAudioApiByDefault = 0x162;
          inline constexpr uintptr_t ListenerObject = 0xd0;
          inline constexpr uintptr_t DefaultListenerLocation = 0x148;
+         inline constexpr uintptr_t ListenerType = 0x154;
          inline constexpr uintptr_t ListenerCFrame = 0x108;
          inline constexpr uintptr_t RespectFilteringEnabled = 0x164;
          inline constexpr uintptr_t RolloffScale = 0x158;
          inline constexpr uintptr_t DopplerScale = 0x150;
          inline constexpr uintptr_t DistanceFactor = 0x14c;
+         inline constexpr uintptr_t AmbientReverb = 0x138;
          inline constexpr uintptr_t AcousticSimulationEnabled = 0x160;
          inline constexpr uintptr_t ReverbEnabled = 0x165;
          inline constexpr uintptr_t DiffractionEnabled = 0x161;
          inline constexpr uintptr_t CharacterSoundsUseNewApi = 0x140;
-         inline constexpr uintptr_t AudioApiByDefault = 0x13c;
+         inline constexpr uintptr_t VolumetricAudio = 0x15c;
     }
 
     namespace SpringConstraint {
          inline constexpr uintptr_t FreeLength = 0x160;
          inline constexpr uintptr_t Stiffness = 0x174;
          inline constexpr uintptr_t MinLength = 0x16c;
+         inline constexpr uintptr_t LimitsEnabled = 0x17c;
          inline constexpr uintptr_t Coils = 0x158;
          inline constexpr uintptr_t Damping = 0x15c;
          inline constexpr uintptr_t MaxForce = 0x164;
          inline constexpr uintptr_t MaxLength = 0x168;
-         inline constexpr uintptr_t Radius = 0x170;
          inline constexpr uintptr_t Thickness = 0x178;
     }
 
@@ -2136,6 +2241,7 @@ namespace Offsets {
 
     namespace ThirdPartyUserService {
          inline constexpr uintptr_t FriendCommunicationRestrictionStatus = 0xa8;
+         inline constexpr uintptr_t VoiceChatRestrictionStatus = 0xac;
          inline constexpr uintptr_t HasActiveUser = 0xb0;
     }
 
@@ -2149,6 +2255,7 @@ namespace Offsets {
          inline constexpr uintptr_t Is30FpsThrottleEnabled = 0xfc;
          inline constexpr uintptr_t TestCount = 0xf0;
          inline constexpr uintptr_t AutoRuns = 0xf8;
+         inline constexpr uintptr_t WarnCount = 0xf4;
          inline constexpr uintptr_t ErrorCount = 0xe8;
     }
 
@@ -2178,6 +2285,7 @@ namespace Offsets {
     namespace HapticEffect {
          inline constexpr uintptr_t Looped = 0xd4;
          inline constexpr uintptr_t Radius = 0xcc;
+         inline constexpr uintptr_t Position = 0xc0;
          inline constexpr uintptr_t Type = 0xd0;
     }
 
@@ -2198,6 +2306,10 @@ namespace Offsets {
 
     namespace UIListLayout {
          inline constexpr uintptr_t VerticalPadding = 0x150;
+         inline constexpr uintptr_t VerticalFlex = 0x160;
+         inline constexpr uintptr_t Wraps = 0x164;
+         inline constexpr uintptr_t HorizontalFlex = 0x158;
+         inline constexpr uintptr_t HorizontalPadding = 0x148;
          inline constexpr uintptr_t ItemLineAlignment = 0x15c;
     }
 
@@ -2206,9 +2318,6 @@ namespace Offsets {
          inline constexpr uintptr_t IsActive = 0x142;
          inline constexpr uintptr_t Speed = 0x13c;
          inline constexpr uintptr_t CurrentFrame = 0x138;
-         inline constexpr uintptr_t TimePosition = 0x130;
-         inline constexpr uintptr_t Enabled = 0x141;
-         inline constexpr uintptr_t AutoPlay = 0x140;
     }
 
     namespace ParabolaAdornment {
@@ -2258,6 +2367,7 @@ namespace Offsets {
          inline constexpr uintptr_t VRDeviceAvailable = 0x120;
          inline constexpr uintptr_t LaserPointer = 0x10c;
          inline constexpr uintptr_t VREnabled = 0x121;
+         inline constexpr uintptr_t VRSessionActive = 0x122;
          inline constexpr uintptr_t AutomaticScaling = 0x100;
          inline constexpr uintptr_t AvatarGestures = 0x11c;
          inline constexpr uintptr_t ControllerModels = 0x104;
@@ -2294,8 +2404,10 @@ namespace Offsets {
          inline constexpr uintptr_t SortType = 0x150;
          inline constexpr uintptr_t MaxPageSize = 0x148;
          inline constexpr uintptr_t SearchKeyword = 0xe0;
+         inline constexpr uintptr_t MinDuration = 0x14c;
          inline constexpr uintptr_t AudioSubType = 0x140;
          inline constexpr uintptr_t Artist = 0xc0;
+         inline constexpr uintptr_t MaxDuration = 0x144;
          inline constexpr uintptr_t Title = 0x120;
          inline constexpr uintptr_t AudioSubtype = 0x140;
     }
@@ -2313,12 +2425,12 @@ namespace Offsets {
     namespace BodyVelocity {
          inline constexpr uintptr_t MaxForce = 0x270;
          inline constexpr uintptr_t maxForce = 0x270;
-         inline constexpr uintptr_t P = 0x288;
     }
 
     namespace Packages {
          inline constexpr uintptr_t OverridesRecalculated = 0xb1;
          inline constexpr uintptr_t ShellPackagesCount = 0xa8;
+         inline constexpr uintptr_t SkippedInstancesCount = 0xac;
          inline constexpr uintptr_t IsDehydrated = 0xb0;
     }
 
@@ -2334,10 +2446,11 @@ namespace Offsets {
 
     namespace BodyColors {
          inline constexpr uintptr_t RightArmColor3 = 0xdc;
+         inline constexpr uintptr_t LeftArmColor3 = 0xbc;
          inline constexpr uintptr_t RightArmColor = 0xd8;
-         inline constexpr uintptr_t HeadColor3 = 0xac;
+         inline constexpr uintptr_t RightLegColor3 = 0xec;
          inline constexpr uintptr_t TorsoColor = 0xf8;
-         inline constexpr uintptr_t LeftLegColor3 = 0xcc;
+         inline constexpr uintptr_t HeadColor = 0xa8;
          inline constexpr uintptr_t RightLegColor = 0xe8;
          inline constexpr uintptr_t LeftArmColor = 0xb8;
          inline constexpr uintptr_t LeftLegColor = 0xc8;
@@ -2386,6 +2499,7 @@ namespace Offsets {
          inline constexpr uintptr_t AudioInteractionGroup = 0x138;
          inline constexpr uintptr_t PositionType = 0x150;
          inline constexpr uintptr_t PositionInstance = 0x120;
+         inline constexpr uintptr_t AcousticSimulationEnabled = 0x15c;
          inline constexpr uintptr_t OcclusionEnabled = 0x14c;
     }
 
@@ -2394,6 +2508,7 @@ namespace Offsets {
          inline constexpr uintptr_t ConversationDistance = 0xe8;
          inline constexpr uintptr_t GoodbyeChoiceActive = 0xf8;
          inline constexpr uintptr_t InitialPrompt = 0xb8;
+         inline constexpr uintptr_t TriggerOffset = 0xd8;
          inline constexpr uintptr_t BehaviorType = 0xe4;
          inline constexpr uintptr_t Purpose = 0xec;
          inline constexpr uintptr_t Tone = 0xf0;
@@ -2427,16 +2542,6 @@ namespace Offsets {
          inline constexpr uintptr_t Data = 0xc0;
     }
 
-    namespace Explosion {
-         inline constexpr uintptr_t TimeScale = 0xf8;
-         inline constexpr uintptr_t ExplosionType = 0xf0;
-         inline constexpr uintptr_t LocalTransparencyModifier = 0xf4;
-         inline constexpr uintptr_t BlastPressure = 0xe4;
-         inline constexpr uintptr_t BlastRadius = 0xe8;
-         inline constexpr uintptr_t DestroyJointRadiusPercent = 0xec;
-         inline constexpr uintptr_t Visible = 0xfc;
-    }
-
     namespace PartOperation {
          inline constexpr uintptr_t ComponentIndex = 0x3a8;
          inline constexpr uintptr_t DCDPropertyData = 0x350;
@@ -2457,10 +2562,6 @@ namespace Offsets {
          inline constexpr uintptr_t Layout = 0x120;
     }
 
-    namespace SelectionPointLasso {
-         inline constexpr uintptr_t Point = 0xf0;
-    }
-
     namespace AirController {
          inline constexpr uintptr_t MaintainAngularMomentum = 0xe8;
          inline constexpr uintptr_t TurnSpeedFactor = 0xe4;
@@ -2469,7 +2570,6 @@ namespace Offsets {
          inline constexpr uintptr_t BalanceSpeed = 0xd8;
          inline constexpr uintptr_t LinearImpulse = 0xc8;
          inline constexpr uintptr_t MoveMaxForce = 0xdc;
-         inline constexpr uintptr_t TurnMaxTorque = 0xe0;
     }
 
     namespace VideoFrame {
@@ -2481,6 +2581,7 @@ namespace Offsets {
          inline constexpr uintptr_t Looped = 0x6e0;
          inline constexpr uintptr_t Playing = 0x6e1;
          inline constexpr uintptr_t Volume = 0x6dc;
+         inline constexpr uintptr_t RollOffMode = 0x6d8;
          inline constexpr uintptr_t InternalVideoUsage = 0x6c8;
          inline constexpr uintptr_t InternalVideoUsageLabel = 0x698;
     }
@@ -2520,9 +2621,14 @@ namespace Offsets {
          inline constexpr uintptr_t MaxAngle = 0x160;
          inline constexpr uintptr_t LimitEnabled = 0x174;
          inline constexpr uintptr_t Damping = 0x15c;
-         inline constexpr uintptr_t Stiffness = 0x170;
          inline constexpr uintptr_t Radius = 0x168;
          inline constexpr uintptr_t Restitution = 0x16c;
+    }
+
+    namespace NoCollisionConstraint {
+         inline constexpr uintptr_t Part1 = 0xb0;
+         inline constexpr uintptr_t Enabled = 0xc0;
+         inline constexpr uintptr_t Part0 = 0xa0;
     }
 
     namespace CanvasGroup {
@@ -2532,6 +2638,7 @@ namespace Offsets {
     namespace LocalizationService {
          inline constexpr uintptr_t SystemLocaleId = 0x308;
          inline constexpr uintptr_t IsImageCaptureEnabled = 0x120;
+         inline constexpr uintptr_t ShouldUseImageLocalizationTable = 0x122;
          inline constexpr uintptr_t ForcePlayModeGameLocaleId = 0xb0;
          inline constexpr uintptr_t GameSourceLanguageId = 0xf0;
          inline constexpr uintptr_t ForcePlayModeRobloxLocaleId = 0xd0;
@@ -2555,6 +2662,19 @@ namespace Offsets {
          inline constexpr uintptr_t TeamColor = 0x1c8;
     }
 
+    namespace UIGridLayout {
+         inline constexpr uintptr_t CellSize = 0x158;
+         inline constexpr uintptr_t StartCorner = 0x17c;
+         inline constexpr uintptr_t FillDirectionMaxCells = 0x178;
+         inline constexpr uintptr_t CellPadding = 0x148;
+    }
+
+    namespace ModuleScript {
+         inline constexpr uintptr_t Confidential = 0x160;
+         inline constexpr uintptr_t LinkedSource = 0xf0;
+         inline constexpr uintptr_t Source = 0x118;
+    }
+
     namespace GuiBase3d {
          inline constexpr uintptr_t Transparency = 0xcc;
          inline constexpr uintptr_t Visible = 0xd0;
@@ -2576,11 +2696,13 @@ namespace Offsets {
          inline constexpr uintptr_t RotationOrder = 0x98;
     }
 
-    namespace BodyThrust {
-         inline constexpr uintptr_t Force = 0x268;
-         inline constexpr uintptr_t Location = 0x274;
-         inline constexpr uintptr_t force = 0x268;
-         inline constexpr uintptr_t location = 0x274;
+    namespace Explosion {
+         inline constexpr uintptr_t ExplosionType = 0xf0;
+         inline constexpr uintptr_t LocalTransparencyModifier = 0xf4;
+         inline constexpr uintptr_t BlastPressure = 0xe4;
+         inline constexpr uintptr_t BlastRadius = 0xe8;
+         inline constexpr uintptr_t DestroyJointRadiusPercent = 0xec;
+         inline constexpr uintptr_t Visible = 0xfc;
     }
 
     namespace SelectionSphere {
@@ -2592,6 +2714,7 @@ namespace Offsets {
          inline constexpr uintptr_t Sides = 0x198;
          inline constexpr uintptr_t Height = 0x190;
          inline constexpr uintptr_t Size = 0x19c;
+         inline constexpr uintptr_t Shading = 0x194;
          inline constexpr uintptr_t DoubleSided = 0x1a0;
     }
 
@@ -2601,11 +2724,16 @@ namespace Offsets {
          inline constexpr uintptr_t size_xml = 0xbc;
          inline constexpr uintptr_t Opacity = 0xb4;
          inline constexpr uintptr_t Color = 0xa0;
-         inline constexpr uintptr_t RiseVelocity = 0xb8;
          inline constexpr uintptr_t TimeScale = 0xb0;
          inline constexpr uintptr_t opacity_xml = 0xb4;
-         inline constexpr uintptr_t riseVelocity_xml = 0xb8;
          inline constexpr uintptr_t LocalTransparencyModifier = 0xac;
+    }
+
+    namespace SurfaceGui {
+         inline constexpr uintptr_t CanvasSize = 0x608;
+         inline constexpr uintptr_t ClipsDescendants = 0x635;
+         inline constexpr uintptr_t HorizontalCurvature = 0x614;
+         inline constexpr uintptr_t MaxDistance = 0x61c;
     }
 
     namespace ChatInputBarConfiguration {
@@ -2644,6 +2772,7 @@ namespace Offsets {
          inline constexpr uintptr_t IsLegacyChatDisabled = 0x1ee;
          inline constexpr uintptr_t HasSeenDeprecationDialog = 0x1ed;
          inline constexpr uintptr_t CreateDefaultTextChannels = 0x1ec;
+         inline constexpr uintptr_t CreateDefaultCommands = 0x1eb;
     }
 
     namespace SelectionLasso {
@@ -2669,14 +2798,9 @@ namespace Offsets {
 
     namespace AnimationTrack {
          inline constexpr uintptr_t Animation = 0xa0;
-         inline constexpr uintptr_t Length = 0x170;
          inline constexpr uintptr_t Speed = 0xbc;
          inline constexpr uintptr_t TimePosition = 0xc0;
          inline constexpr uintptr_t WeightTarget = 0xc8;
-    }
-
-    namespace Team {
-         inline constexpr uintptr_t ChildOrder = 0x98;
     }
 
     namespace Constraint {
@@ -2699,20 +2823,15 @@ namespace Offsets {
          inline constexpr uintptr_t Transform = 0x168;
     }
 
-    namespace TerrainDetail {
-         inline constexpr uintptr_t EmissiveMaskContent = 0xd0;
-         inline constexpr uintptr_t NormalMapContent = 0x130;
-         inline constexpr uintptr_t MetalnessMapContent = 0x100;
-         inline constexpr uintptr_t ColorMapContent = 0xa0;
-    }
-
     namespace BubbleChatConfiguration {
          inline constexpr uintptr_t MinimizeDistance = 0x10c;
          inline constexpr uintptr_t AdorneeName = 0xa0;
          inline constexpr uintptr_t TextSize = 0xd0;
+         inline constexpr uintptr_t BackgroundColor3 = 0xd8;
          inline constexpr uintptr_t BubblesSpacing = 0x100;
          inline constexpr uintptr_t Enabled = 0x114;
          inline constexpr uintptr_t BubbleDuration = 0xfc;
+         inline constexpr uintptr_t LocalPlayerStudsOffset = 0xe4;
          inline constexpr uintptr_t MaxDistance = 0x108;
          inline constexpr uintptr_t TextColor3 = 0xf0;
          inline constexpr uintptr_t VerticalStudsOffset = 0x110;
@@ -2727,6 +2846,7 @@ namespace Offsets {
          inline constexpr uintptr_t Skipped = 0x8c;
          inline constexpr uintptr_t TimedOut = 0x94;
          inline constexpr uintptr_t Passed = 0x88;
+         inline constexpr uintptr_t Unsupported = 0x9c;
          inline constexpr uintptr_t Status = 0x90;
          inline constexpr uintptr_t Cancelled = 0x80;
     }
@@ -2735,6 +2855,7 @@ namespace Offsets {
          inline constexpr uintptr_t OutlineTransparency = 0xd4;
          inline constexpr uintptr_t OutlineColor = 0xbc;
          inline constexpr uintptr_t Adornee = 0xa0;
+         inline constexpr uintptr_t Enabled = 0xdc;
          inline constexpr uintptr_t FillColor = 0xb0;
          inline constexpr uintptr_t FillTransparency = 0xcc;
          inline constexpr uintptr_t LineThickness = 0xd0;
@@ -2787,9 +2908,10 @@ namespace Offsets {
          inline constexpr uintptr_t CapturesViewConfiguration = 0xa8;
     }
 
-    namespace BodyForce {
-         inline constexpr uintptr_t force = 0x268;
-         inline constexpr uintptr_t Force = 0x268;
+    namespace SphereHandleAdornment {
+         inline constexpr uintptr_t Shading = 0x194;
+         inline constexpr uintptr_t DoubleSided = 0x198;
+         inline constexpr uintptr_t Radius = 0x190;
     }
 
     namespace AtmosphereSensor {
@@ -2810,6 +2932,12 @@ namespace Offsets {
 
     namespace AudioDeviceOutput {
          inline constexpr uintptr_t Player = 0x120;
+    }
+
+    namespace Plugin {
+         inline constexpr uintptr_t DisableUIDragDetectorDrags = 0xc4;
+         inline constexpr uintptr_t IsDebuggable = 0xc5;
+         inline constexpr uintptr_t HostDataModelType = 0xc0;
     }
 
     namespace DataStoreService {
@@ -2867,7 +2995,6 @@ namespace Offsets {
          inline constexpr uintptr_t PrefixTextProperties = 0xf8;
          inline constexpr uintptr_t TextSize = 0x130;
          inline constexpr uintptr_t TextColor3 = 0x118;
-         inline constexpr uintptr_t TextStrokeColor3 = 0x124;
     }
 
     namespace AnimationClip {
@@ -2899,13 +3026,6 @@ namespace Offsets {
          inline constexpr uintptr_t SelectedControlPoint = 0xd4;
          inline constexpr uintptr_t ZIndex = 0xe0;
          inline constexpr uintptr_t Transparency = 0xdc;
-    }
-
-    namespace SurfaceGui {
-         inline constexpr uintptr_t Shape = 0x624;
-         inline constexpr uintptr_t ClipsDescendants = 0x635;
-         inline constexpr uintptr_t HorizontalCurvature = 0x614;
-         inline constexpr uintptr_t MaxDistance = 0x61c;
     }
 
     namespace ReverbSoundEffect {
@@ -2944,6 +3064,7 @@ namespace Offsets {
          inline constexpr uintptr_t Width = 0xcc;
          inline constexpr uintptr_t Font = 0xc0;
          inline constexpr uintptr_t Text = 0xa0;
+         inline constexpr uintptr_t Size = 0xc8;
     }
 
     namespace TextFilterTranslatedResult {
@@ -2992,11 +3113,9 @@ namespace Offsets {
          inline constexpr uintptr_t AngularRestitution = 0x1c0;
          inline constexpr uintptr_t AngularSpeed = 0x1c4;
          inline constexpr uintptr_t AngularVelocity = 0x1c8;
-         inline constexpr uintptr_t LowerAngle = 0x1d0;
          inline constexpr uintptr_t MotorMaxAngularAcceleration = 0x1d4;
          inline constexpr uintptr_t MotorMaxTorque = 0x1d8;
          inline constexpr uintptr_t RotationAxisVisible = 0x1e9;
-         inline constexpr uintptr_t ServoMaxTorque = 0x1dc;
          inline constexpr uintptr_t AngularActuatorType = 0x1b8;
     }
 
@@ -3021,6 +3140,7 @@ namespace Offsets {
          inline constexpr uintptr_t WindowSize = 0x124;
          inline constexpr uintptr_t SampleRate = 0x120;
          inline constexpr uintptr_t Layout = 0x118;
+         inline constexpr uintptr_t SampleFormat = 0x11c;
     }
 
     namespace InputObject {
@@ -3036,29 +3156,10 @@ namespace Offsets {
 
     namespace AuroraScriptObject {
          inline constexpr uintptr_t BehaviorWeak = 0x98;
-         inline constexpr uintptr_t LODLevel = 0xbc;
          inline constexpr uintptr_t FrameId = 0xb8;
          inline constexpr uintptr_t MaxFrequency = 0xc0;
          inline constexpr uintptr_t BoundInstanceWeak = 0xa8;
          inline constexpr uintptr_t PriorFrameInvoked = 0xc4;
-    }
-
-    namespace AlignOrientation {
-         inline constexpr uintptr_t ReactionTorqueEnabled = 0x19d;
-         inline constexpr uintptr_t CFrame = 0x158;
-         inline constexpr uintptr_t MaxAngularVelocity = 0x18c;
-         inline constexpr uintptr_t PrimaryAxisOnly = 0x19c;
-         inline constexpr uintptr_t Responsiveness = 0x198;
-         inline constexpr uintptr_t RigidityEnabled = 0x19e;
-         inline constexpr uintptr_t AlignType = 0x188;
-         inline constexpr uintptr_t MaxTorque = 0x190;
-    }
-
-    namespace Glue {
-         inline constexpr uintptr_t F0 = 0x170;
-         inline constexpr uintptr_t F3 = 0x194;
-         inline constexpr uintptr_t F1 = 0x17c;
-         inline constexpr uintptr_t F2 = 0x188;
     }
 
     namespace AudioFader {
@@ -3074,6 +3175,7 @@ namespace Offsets {
 
     namespace SkateboardPlatform {
          inline constexpr uintptr_t Steer = 0x214;
+         inline constexpr uintptr_t ControllingHumanoid = 0x200;
          inline constexpr uintptr_t MoveState = 0x210;
          inline constexpr uintptr_t Controller = 0x1f0;
          inline constexpr uintptr_t Throttle = 0x218;
@@ -3091,20 +3193,20 @@ namespace Offsets {
          inline constexpr uintptr_t formFactor = 0x1b8;
     }
 
-    namespace InternalSyncItem {
-         inline constexpr uintptr_t Enabled = 0xc9;
-         inline constexpr uintptr_t AutoSync = 0xc8;
-         inline constexpr uintptr_t Target = 0xb8;
-    }
-
     namespace WireframeHandleAdornment {
          inline constexpr uintptr_t Thickness = 0x19c;
-         inline constexpr uintptr_t Scale = 0x190;
+    }
+
+    namespace TextChatCommand {
+         inline constexpr uintptr_t AutocompleteVisible = 0xdc;
+         inline constexpr uintptr_t SecondaryAlias = 0xb8;
+         inline constexpr uintptr_t MatchMode = 0xd8;
     }
 
     namespace SurfaceLight {
          inline constexpr uintptr_t Angle = 0xc0;
          inline constexpr uintptr_t Range = 0xc8;
+         inline constexpr uintptr_t Face = 0xc4;
     }
 
     namespace AvatarSettings {
@@ -3141,6 +3243,7 @@ namespace Offsets {
 
     namespace ArcHandles {
          inline constexpr uintptr_t MouseLeaveConnectionCount = 0x11c;
+         inline constexpr uintptr_t MouseButton1DownConnectionCount = 0x10c;
          inline constexpr uintptr_t Axes = 0x108;
          inline constexpr uintptr_t MouseButton1UpConnectionCount = 0x110;
          inline constexpr uintptr_t MouseDragConnectionCount = 0x114;
@@ -3149,13 +3252,11 @@ namespace Offsets {
 
     namespace GroundController {
          inline constexpr uintptr_t Friction = 0xdc;
-         inline constexpr uintptr_t StandSpeed = 0xec;
          inline constexpr uintptr_t DecelerationTime = 0xd8;
          inline constexpr uintptr_t AccelerationLean = 0xc8;
          inline constexpr uintptr_t AccelerationTime = 0xcc;
          inline constexpr uintptr_t BalanceMaxTorque = 0xd0;
          inline constexpr uintptr_t BalanceSpeed = 0xd4;
-         inline constexpr uintptr_t FrictionWeight = 0xe0;
          inline constexpr uintptr_t GroundOffset = 0xe4;
          inline constexpr uintptr_t StandForce = 0xe8;
          inline constexpr uintptr_t TurnSpeedFactor = 0xf0;
@@ -3171,6 +3272,7 @@ namespace Offsets {
          inline constexpr uintptr_t PlayingReplicating = 0x18c;
          inline constexpr uintptr_t AutoPlayInStudio = 0x189;
          inline constexpr uintptr_t PlaybackSpeed = 0x180;
+         inline constexpr uintptr_t TimePosition = 0x170;
          inline constexpr uintptr_t VideoContent = 0x120;
          inline constexpr uintptr_t Looping = 0x18b;
          inline constexpr uintptr_t IsPlaying = 0x18a;
@@ -3200,21 +3302,23 @@ namespace Offsets {
          inline constexpr uintptr_t UpdatedTime = 0xc0;
     }
 
+    namespace Glue {
+         inline constexpr uintptr_t F3 = 0x194;
+         inline constexpr uintptr_t F2 = 0x188;
+    }
+
     namespace PartOperationAsset {
          inline constexpr uintptr_t MeshData = 0xb8;
+    }
+
+    namespace Skin {
+         inline constexpr uintptr_t SkinColor = 0xa8;
     }
 
     namespace QueueMessage {
          inline constexpr uintptr_t Key = 0xb8;
          inline constexpr uintptr_t IsFinalDelivery = 0xe0;
          inline constexpr uintptr_t PublishedAt = 0xd8;
-    }
-
-    namespace BodyPosition {
-         inline constexpr uintptr_t D = 0x288;
-         inline constexpr uintptr_t P = 0x28c;
-         inline constexpr uintptr_t MaxForce = 0x270;
-         inline constexpr uintptr_t maxForce = 0x270;
     }
 
     namespace AudioFilter {
@@ -3233,6 +3337,11 @@ namespace Offsets {
          inline constexpr uintptr_t Bypass = 0x134;
     }
 
+    namespace AssetDeliveryProxy {
+         inline constexpr uintptr_t StartServer = 0xd4;
+         inline constexpr uintptr_t Interface = 0xb0;
+    }
+
     namespace AssetPatchSettings {
          inline constexpr uintptr_t PatchId = 0xd8;
          inline constexpr uintptr_t OutputPath = 0xb8;
@@ -3244,7 +3353,6 @@ namespace Offsets {
 
     namespace CompressorSoundEffect {
          inline constexpr uintptr_t Release = 0xfc;
-         inline constexpr uintptr_t Ratio = 0xf8;
          inline constexpr uintptr_t Attack = 0xf0;
          inline constexpr uintptr_t GainMakeup = 0xf4;
          inline constexpr uintptr_t SideChain = 0xe0;
@@ -3264,6 +3372,7 @@ namespace Offsets {
     namespace AdGui {
          inline constexpr uintptr_t AdShape = 0x640;
          inline constexpr uintptr_t FallbackImage = 0x618;
+         inline constexpr uintptr_t EnableVideoAds = 0x644;
          inline constexpr uintptr_t FallbackImageContent = 0x618;
     }
 
@@ -3281,10 +3390,18 @@ namespace Offsets {
          inline constexpr uintptr_t PlaybackState = 0x98;
     }
 
-    namespace PhysicsActivitySensor {
-         inline constexpr uintptr_t Position = 0x238;
-         inline constexpr uintptr_t Active = 0x250;
-         inline constexpr uintptr_t Size = 0x244;
+    namespace BodyPosition {
+         inline constexpr uintptr_t P = 0x28c;
+         inline constexpr uintptr_t MaxForce = 0x270;
+         inline constexpr uintptr_t maxForce = 0x270;
+    }
+
+    namespace Fire {
+         inline constexpr uintptr_t heat_xml = 0xc0;
+         inline constexpr uintptr_t TimeScale = 0xbc;
+         inline constexpr uintptr_t Color = 0xa0;
+         inline constexpr uintptr_t Heat = 0xc0;
+         inline constexpr uintptr_t Enabled = 0xc8;
     }
 
     namespace MaterialVariant {
@@ -3293,6 +3410,11 @@ namespace Offsets {
          inline constexpr uintptr_t EmissiveMaskContent = 0xd0;
          inline constexpr uintptr_t MetalnessMapContent = 0x100;
          inline constexpr uintptr_t NormalMapContent = 0x130;
+         inline constexpr uintptr_t TexturePack = 0x1a0;
+    }
+
+    namespace PhysicsActivitySensor {
+         inline constexpr uintptr_t Active = 0x250;
     }
 
     namespace Seat {
@@ -3302,9 +3424,14 @@ namespace Offsets {
     namespace SurfaceAppearance {
          inline constexpr uintptr_t EmissiveMaskContent = 0xd0;
          inline constexpr uintptr_t MetalnessMapContent = 0x100;
+         inline constexpr uintptr_t TexturePack = 0x1a0;
+         inline constexpr uintptr_t EmissiveTint = 0x1cc;
          inline constexpr uintptr_t ColorMapContent = 0xa0;
          inline constexpr uintptr_t NormalMapContent = 0x130;
+         inline constexpr uintptr_t EmissiveStrength = 0x1dc;
          inline constexpr uintptr_t AlphaMode = 0x1d8;
+         inline constexpr uintptr_t ResampleMode = 0x1e0;
+         inline constexpr uintptr_t SurfaceSlot = 0x1e4;
     }
 
     namespace InputContext {
@@ -3315,6 +3442,7 @@ namespace Offsets {
          inline constexpr uintptr_t LeftRight = 0xc0;
          inline constexpr uintptr_t TopBottom = 0xc4;
          inline constexpr uintptr_t FaceId = 0xb8;
+         inline constexpr uintptr_t InOut = 0xbc;
     }
 
     namespace Part {
@@ -3348,11 +3476,6 @@ namespace Offsets {
          inline constexpr uintptr_t StackTrace = 0x98;
     }
 
-    namespace NoCollisionConstraint {
-         inline constexpr uintptr_t Enabled = 0xc0;
-         inline constexpr uintptr_t Part0 = 0xa0;
-    }
-
     namespace PluginToolbarButton {
          inline constexpr uintptr_t Icon = 0xf0;
          inline constexpr uintptr_t Enabled = 0x111;
@@ -3381,14 +3504,15 @@ namespace Offsets {
          inline constexpr uintptr_t IsCaptureModeForReport = 0xa8;
     }
 
-    namespace LodDataEntity {
-         inline constexpr uintptr_t EntitySource = 0xc0;
-         inline constexpr uintptr_t SlimAnimationSource = 0xd0;
-         inline constexpr uintptr_t TranscoderFailureReason = 0xa0;
+    namespace Attachment {
+         inline constexpr uintptr_t Visible = 0xc4;
+         inline constexpr uintptr_t Axis = 0xa0;
+         inline constexpr uintptr_t SecondaryAxis = 0xb8;
     }
 
     namespace Handles {
          inline constexpr uintptr_t MouseEnterConnectionCount = 0x118;
+         inline constexpr uintptr_t MouseButton1DownConnectionCount = 0x10c;
          inline constexpr uintptr_t Faces = 0x108;
          inline constexpr uintptr_t MouseButton1UpConnectionCount = 0x110;
          inline constexpr uintptr_t MouseDragConnectionCount = 0x114;
@@ -3457,16 +3581,17 @@ namespace Offsets {
          inline constexpr uintptr_t BinType = 0x460;
     }
 
-    namespace Attachment {
-         inline constexpr uintptr_t Axis = 0xa0;
-         inline constexpr uintptr_t SecondaryAxis = 0xb8;
-    }
-
     namespace BubbleChatMessageProperties {
          inline constexpr uintptr_t BackgroundColor3 = 0x110;
          inline constexpr uintptr_t TextColor3 = 0x11c;
          inline constexpr uintptr_t TextSize = 0x108;
          inline constexpr uintptr_t TailVisible = 0x128;
+    }
+
+    namespace BodyPartDescription {
+         inline constexpr uintptr_t BodyPart = 0xdc;
+         inline constexpr uintptr_t AssetId = 0xc8;
+         inline constexpr uintptr_t Instance = 0xb8;
     }
 
     namespace IntConstrainedValue {
@@ -3477,6 +3602,7 @@ namespace Offsets {
 
     namespace SlimAnimationDataEntity {
          inline constexpr uintptr_t EntitySource = 0xd8;
+         inline constexpr uintptr_t SlimReplicationTimestampSec = 0xf0;
          inline constexpr uintptr_t NumBones = 0xfc;
          inline constexpr uintptr_t RootIndex = 0x100;
     }
@@ -3497,18 +3623,11 @@ namespace Offsets {
          inline constexpr uintptr_t Layout = 0x118;
          inline constexpr uintptr_t SampleRate = 0x120;
          inline constexpr uintptr_t WindowSize = 0x124;
+         inline constexpr uintptr_t SampleFormat = 0x11c;
     }
 
     namespace Flag {
          inline constexpr uintptr_t TeamColor = 0x5b0;
-    }
-
-    namespace TestResult {
-         inline constexpr uintptr_t FailedChecks = 0x100;
-         inline constexpr uintptr_t SuiteName = 0x78;
-         inline constexpr uintptr_t TestId = 0x98;
-         inline constexpr uintptr_t TestName = 0xb8;
-         inline constexpr uintptr_t Status = 0x108;
     }
 
     namespace BaseScript {
@@ -3532,10 +3651,16 @@ namespace Offsets {
          inline constexpr uintptr_t SimulationFidelity = 0x164;
          inline constexpr uintptr_t OcclusionEnabled = 0x158;
          inline constexpr uintptr_t AudioInteractionGroup = 0x138;
+         inline constexpr uintptr_t PositionType = 0x15c;
          inline constexpr uintptr_t AcousticSimulationEnabled = 0x168;
          inline constexpr uintptr_t ReverbEnabled = 0x160;
          inline constexpr uintptr_t DiffractionEnabled = 0x150;
          inline constexpr uintptr_t DistanceAttenuationMode = 0x154;
+    }
+
+    namespace Noise {
+         inline constexpr uintptr_t Seed = 0x9c;
+         inline constexpr uintptr_t NoiseType = 0x98;
     }
 
     namespace FlangeSoundEffect {
@@ -3546,11 +3671,6 @@ namespace Offsets {
 
     namespace StudioData {
          inline constexpr uintptr_t EnableScriptCollabByDefaultOnLoad = 0xb0;
-    }
-
-    namespace SphereHandleAdornment {
-         inline constexpr uintptr_t DoubleSided = 0x198;
-         inline constexpr uintptr_t Radius = 0x190;
     }
 
     namespace Selection {
@@ -3625,11 +3745,6 @@ namespace Offsets {
          inline constexpr uintptr_t StudsPerTileV = 0x2e4;
     }
 
-    namespace TextChatCommand {
-         inline constexpr uintptr_t SecondaryAlias = 0xb8;
-         inline constexpr uintptr_t MatchMode = 0xd8;
-    }
-
     namespace TestSuite {
          inline constexpr uintptr_t TimeoutSec = 0x78;
     }
@@ -3643,11 +3758,6 @@ namespace Offsets {
          inline constexpr uintptr_t Dirty = 0x37c;
     }
 
-    namespace ModuleScript {
-         inline constexpr uintptr_t LinkedSource = 0xf0;
-         inline constexpr uintptr_t Source = 0x118;
-    }
-
     namespace StarterGear {
          inline constexpr uintptr_t Loaded = 0x98;
     }
@@ -3655,6 +3765,7 @@ namespace Offsets {
     namespace SpotLight {
          inline constexpr uintptr_t Angle = 0xc0;
          inline constexpr uintptr_t Range = 0xc8;
+         inline constexpr uintptr_t Face = 0xc4;
     }
 
     namespace ScreenshotHud {
@@ -3666,14 +3777,6 @@ namespace Offsets {
 
     namespace DockWidgetPluginGui {
          inline constexpr uintptr_t HostWidgetWasRestored = 0x638;
-    }
-
-    namespace Plugin {
-         inline constexpr uintptr_t HostDataModelType = 0xc0;
-    }
-
-    namespace Noise {
-         inline constexpr uintptr_t NoiseType = 0x98;
     }
 
     namespace EqualizerSoundEffect {
@@ -3716,9 +3819,14 @@ namespace Offsets {
     namespace RenderingTest {
          inline constexpr uintptr_t Description = 0xa0;
          inline constexpr uintptr_t PerfTest = 0x124;
+         inline constexpr uintptr_t RenderingTestFrameCount = 0x11c;
          inline constexpr uintptr_t ShouldSkip = 0x125;
          inline constexpr uintptr_t Ticket = 0xc0;
          inline constexpr uintptr_t Timeout = 0x120;
+    }
+
+    namespace BrickColorValue {
+         inline constexpr uintptr_t Value = 0xa0;
     }
 
     namespace Capture {
@@ -3734,23 +3842,12 @@ namespace Offsets {
          inline constexpr uintptr_t Level = 0x120;
     }
 
-    namespace BoxHandleAdornment {
-         inline constexpr uintptr_t Size = 0x190;
-         inline constexpr uintptr_t Shading = 0x19c;
-         inline constexpr uintptr_t DoubleSided = 0x1a0;
-    }
-
     namespace SoundGroup {
          inline constexpr uintptr_t Volume = 0xa0;
     }
 
     namespace Logger {
          inline constexpr uintptr_t Name = 0x78;
-    }
-
-    namespace BodyPartDescription {
-         inline constexpr uintptr_t AssetId = 0xc8;
-         inline constexpr uintptr_t Instance = 0xb8;
     }
 
     namespace InsertService {
@@ -3785,8 +3882,9 @@ namespace Offsets {
          inline constexpr uintptr_t Error = 0x60;
     }
 
-    namespace AssetDeliveryProxy {
-         inline constexpr uintptr_t Interface = 0xb0;
+    namespace BoxHandleAdornment {
+         inline constexpr uintptr_t Shading = 0x19c;
+         inline constexpr uintptr_t DoubleSided = 0x1a0;
     }
 
     namespace AnalyticsService {
@@ -3886,6 +3984,8 @@ namespace Offsets {
          inline constexpr uintptr_t CachedRemoteSource = 0xa0;
          inline constexpr uintptr_t ScriptGuid = 0xb8;
          inline constexpr uintptr_t CachedRemoteSourceLoadState = 0xd8;
+         inline constexpr uintptr_t HasAssociatedDrafts = 0xdc;
+         inline constexpr uintptr_t isPlayerScript = 0xdf;
     }
 
     namespace HiddenSurfaceRemovalAsset {
@@ -3915,12 +4015,22 @@ namespace Offsets {
          inline constexpr uintptr_t Priority = 0x124;
     }
 
+    namespace ContentProvider {
+         inline constexpr uintptr_t RequestQueueSize = 0x1a8;
+    }
+
     namespace PolicyService {
          inline constexpr uintptr_t IsLuobuServer = 0xa8;
+         inline constexpr uintptr_t LuobuWhitelisted = 0xac;
     }
 
     namespace PatchMapping {
          inline constexpr uintptr_t TargetPath = 0xb8;
+    }
+
+    namespace InternalSyncItem {
+         inline constexpr uintptr_t AutoSync = 0xc8;
+         inline constexpr uintptr_t Target = 0xb8;
     }
 
     namespace AnimationBinding {
@@ -3953,10 +4063,17 @@ namespace Offsets {
          inline constexpr uintptr_t AbsoluteSize = 0xfc;
     }
 
+    namespace World {
+         inline constexpr uintptr_t Gravity = 0x298;
+         inline constexpr uintptr_t FallenPartsDestroyHeight = 0x28c;
+         inline constexpr uintptr_t Primitives = 0x320;
+    }
+
     namespace Primitive {
          inline constexpr uintptr_t Size = 0x1c4;
          inline constexpr uintptr_t Flags = 0x1be;
          inline constexpr uintptr_t PrimitiveFlags = 0x1be;
+         inline constexpr uintptr_t Version = 0x158;
     }
 
     namespace PrimitiveFlags {
@@ -3970,17 +4087,11 @@ namespace Offsets {
          inline constexpr uintptr_t page_size = 0x20;
          inline constexpr uintptr_t page_block = 0x24;
          inline constexpr uintptr_t page_data = 0x40;
-         inline constexpr uintptr_t string_len = 0x14;
-         inline constexpr uintptr_t string_data = 0x18;
     }
 
     namespace LuauGlobal {
          inline constexpr uintptr_t page_next_all = 0x8;
-         inline constexpr uintptr_t dummynode = 0x6c1b1a0;
-    }
-
-    namespace World {
-         inline constexpr uintptr_t Primitives = 0x320;
+         inline constexpr uintptr_t dummynode = 0x6bdc8d0;
     }
 
     namespace TechniqueArray {
@@ -4094,7 +4205,7 @@ namespace Offsets {
          inline constexpr uintptr_t TypeInstance = 0x937fb30;
          inline constexpr uintptr_t TypeVector3 = 0x937fe50;
          inline constexpr uintptr_t Storage = 0x10;
-         inline constexpr uintptr_t Size = 0x50;
+         inline constexpr uintptr_t Size = 0x40;
          inline constexpr uintptr_t MgrBool = 0x92af430;
          inline constexpr uintptr_t MgrDouble = 0x92af7d8;
          inline constexpr uintptr_t MgrString = 0x92af260;
@@ -4117,6 +4228,7 @@ namespace Offsets {
     }
 
     namespace RenderJob {
+         inline constexpr uintptr_t FakeDataModel = 0x198;
          inline constexpr uintptr_t RenderView = 0x1e0;
          inline constexpr uintptr_t FrameDtAlt = 0xb8;
          inline constexpr uintptr_t FrameDt = 0xc0;
