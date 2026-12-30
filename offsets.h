@@ -121,6 +121,7 @@ namespace Offsets {
          inline constexpr uintptr_t RenderView = 0xc50;
          inline constexpr uintptr_t FakeDataModel = 0xaf0;
          inline constexpr uintptr_t Dimensions = 0xb10;
+         inline constexpr uintptr_t ViewMatrix = 0x1b0;
     }
 
     namespace FakeDataModel {
@@ -135,6 +136,7 @@ namespace Offsets {
 
     namespace DataModel {
          inline constexpr uintptr_t Workspace = 0x168;
+         inline constexpr uintptr_t ServerIP = 0x5d0;
          inline constexpr uintptr_t CreatorId = 0x198;
          inline constexpr uintptr_t GameId = 0x1a0;
          inline constexpr uintptr_t JobId = 0x2f8;
@@ -152,6 +154,7 @@ namespace Offsets {
 
     namespace Workspace {
          inline constexpr uintptr_t CurrentCamera = 0x4d0;
+         inline constexpr uintptr_t ReadOnlyGravity = 0xa00;
          inline constexpr uintptr_t InputSinkEnabled = 0x52c;
          inline constexpr uintptr_t RenderingCacheOptimizations = 0x578;
          inline constexpr uintptr_t ReplicationFrequency = 0x57c;
@@ -222,6 +225,9 @@ namespace Offsets {
 
     namespace Player {
          inline constexpr uintptr_t LocalPlayer = 0x118;
+         inline constexpr uintptr_t ModelInstance = 0x2d0;
+         inline constexpr uintptr_t Team = 0x310;
+         inline constexpr uintptr_t UserId = 0xb8;
          inline constexpr uintptr_t AccountAge = 0x394;
          inline constexpr uintptr_t Character = 0x2d0;
          inline constexpr uintptr_t DisplayName = 0x120;
@@ -296,6 +302,7 @@ namespace Offsets {
 
     namespace BasePart {
          inline constexpr uintptr_t Primitive = 0x178;
+         inline constexpr uintptr_t ClusterNode = 0x180;
          inline constexpr uintptr_t CastShadow = 0x120;
          inline constexpr uintptr_t Locked = 0x121;
          inline constexpr uintptr_t Massless = 0x122;
@@ -310,6 +317,7 @@ namespace Offsets {
 
     namespace Humanoid {
          inline constexpr uintptr_t HumanoidState = 0x8a8;
+         inline constexpr uintptr_t Health = 0x184;
          inline constexpr uintptr_t HumanoidRootPart = 0x5d0;
          inline constexpr uintptr_t AutoJumpEnabled = 0x1cc;
          inline constexpr uintptr_t AutomaticScalingEnabled = 0x1ce;
@@ -411,6 +419,7 @@ namespace Offsets {
     namespace MouseService {
          inline constexpr uintptr_t InputObject = 0xd8;
          inline constexpr uintptr_t InputObject2 = 0xe8;
+         inline constexpr uintptr_t MousePosition = 0xbc;
     }
 
     namespace Atmosphere {
@@ -472,6 +481,7 @@ namespace Offsets {
 
     namespace Camera {
          inline constexpr uintptr_t CameraType = 0x120;
+         inline constexpr uintptr_t Viewport = 0x284;
          inline constexpr uintptr_t CFrame = 0xc0;
          inline constexpr uintptr_t FieldOfView = 0x128;
          inline constexpr uintptr_t OrthographicSize = 0x140;
@@ -4370,12 +4380,18 @@ namespace Offsets {
          inline constexpr uintptr_t Gravity = 0x298;
          inline constexpr uintptr_t FallenPartsDestroyHeight = 0x28c;
          inline constexpr uintptr_t Primitives = 0x320;
+         inline constexpr uintptr_t worldStepsPerSec = 0x8f8;
     }
 
     namespace Primitive {
          inline constexpr uintptr_t Size = 0x1c4;
          inline constexpr uintptr_t Flags = 0x1be;
          inline constexpr uintptr_t PrimitiveFlags = 0x1be;
+         inline constexpr uintptr_t Rotation = 0xb0;
+         inline constexpr uintptr_t Position = 0xd4;
+         inline constexpr uintptr_t AssemblyLinearVelocity = 0xe0;
+         inline constexpr uintptr_t AssemblyAngularVelocity = 0xec;
+         inline constexpr uintptr_t Material = 0x256;
     }
 
     namespace PrimitiveFlags {
@@ -4533,6 +4549,8 @@ namespace Offsets {
          inline constexpr uintptr_t RenderView = 0x1e0;
          inline constexpr uintptr_t FrameDtAlt = 0xb8;
          inline constexpr uintptr_t FrameDt = 0xc0;
+         inline constexpr uintptr_t FakeDataModel = 0x38;
+         inline constexpr uintptr_t RealDataModel = 0x1f8;
     }
 
     namespace FFlags {
